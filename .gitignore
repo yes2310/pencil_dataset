@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env
+
+datasets/
+runs/
+artifacts/
+*.pt
+*.mp4
+*.tgz
+uv.lock
